@@ -1,0 +1,121 @@
+{
+  "task": "Q12-GLM-HISTORICAL-EVIDENCE-TRACE-AND-PROOF-CONSISTENCY-01",
+  "generated": "2026-12-26",
+  "isolated_output_dir": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-GLM-Historical-Evidence-Trace-01",
+  "scope_note": "只读研究/审计交付。未扫描开发组工作区、未运行任何开发组数值算法、未修改任何既有文件。本任务不产生 G-P2F-PROOF 通过结论、不构成 G2 授权。",
+  "executors": "GLM 执行、GPT 审查（待）、Owner 决策（待）",
+  "file_count": 22,
+  "files": [
+    {
+      "path": "CROSS-ROUND-DEPENDENCY-MAP.md",
+      "bytes": 1022,
+      "sha256": "96d2ee9cce648148fd7fe4ca9013f910034ba8a334940e3a772cb9e4319e0a4a"
+    },
+    {
+      "path": "EVIDENCE-CREDIBILITY-MATRIX.md",
+      "bytes": 1606,
+      "sha256": "7b721424d54a8b5092b8db562c4867c0f6251f4a666a966f1b4b5ce184d031ad"
+    },
+    {
+      "path": "FOURTH-ROUND-REVIEW-NAVIGATION.md",
+      "bytes": 2093,
+      "sha256": "624bad9c3c4aa0467004c12861f42dff76ebe96eb6d0be35e9f9423dd01e1263"
+    },
+    {
+      "path": "HISTORICAL-DEFECT-TRACE.md",
+      "bytes": 5448,
+      "sha256": "ec002fbf93936525f3160a5552b25211fe482efb68b242b5d72dbf76ce5882b1"
+    },
+    {
+      "path": "OWNER-DECISION-AND-AUTHORIZATION-BOUNDARY.md",
+      "bytes": 1262,
+      "sha256": "e6ee020a5ed1434d396bf2276ebd81287ef2e85a0d834e37a1357e06b388564f"
+    },
+    {
+      "path": "PROOF-CONSISTENCY-AUDIT.md",
+      "bytes": 3968,
+      "sha256": "6b7e6dfdc08e7f6dea729e6facd8beefa403de74c6a57a45bad53bec41cf9b08"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1703,
+      "sha256": "fe0f00ed34d6a0c1fc6eddb66ec69aeba704a7c76b741e97472ebf54d27a2ba3"
+    },
+    {
+      "path": "UNRESOLVED-HISTORICAL-ISSUES.md",
+      "bytes": 1206,
+      "sha256": "9bafce9b64dad22c6ba5ae06dedb1725d147c68f0052a1b65494d4dde09a6c05"
+    },
+    {
+      "path": "defect-trace-matrix.json",
+      "bytes": 13101,
+      "sha256": "4cce35fff63c8c15c93f03851ba32ff94988e0457849f0fa4680f61431a29caa"
+    },
+    {
+      "path": "evidence-index.json",
+      "bytes": 6819,
+      "sha256": "fbdb9b1fbf4228e1d79f4e010b7dc6966dafa327ace8790fc763e268280310c2"
+    },
+    {
+      "path": "raw-snapshots/round2/FINAL-ENGINEERING-REPORT.md",
+      "bytes": 5918,
+      "sha256": "f72e26033950ee10bdccd470903fb352051697452d6c4d3e64ed07fc1b36c232"
+    },
+    {
+      "path": "raw-snapshots/round2/G-P2F-PROOF-GATE-AUDIT.md",
+      "bytes": 2183,
+      "sha256": "18c117720ce06a25d48a809e2aea9634f2ed993aea1a968092c69e53f2d67d7f"
+    },
+    {
+      "path": "raw-snapshots/round2/GPT-READ-FIRST.txt",
+      "bytes": 2119,
+      "sha256": "fa9ffafe5027ad62f8e8c2fc4fef3fa6f15c2c9797774c80d3b085fce35c490b"
+    },
+    {
+      "path": "raw-snapshots/round2/GPT-REPORT-ALL.md",
+      "bytes": 15782,
+      "sha256": "35025f9a359c20e86cfb4d35cb7e29ca0b996196aa45f58642c65fa964f7fedc"
+    },
+    {
+      "path": "raw-snapshots/round2/RESUME-STATE.md",
+      "bytes": 14035,
+      "sha256": "012bb2caf9d64cb5badf33ea2446eee3ec99590bd97937a23781a7a525598073"
+    },
+    {
+      "path": "raw-snapshots/round2/失败与反例矩阵-v2.md",
+      "bytes": 6582,
+      "sha256": "fd7f4590d64b3853740d88d93f8aee9fdf73b00cf5218251e2cb1d0973346353"
+    },
+    {
+      "path": "raw-snapshots/round2/未解决问题总表-v2.md",
+      "bytes": 3978,
+      "sha256": "67b9cdeecc5630a7542d00ce6017c15c20b9b40062a928c0e7d3f7e63e87e3f9"
+    },
+    {
+      "path": "raw-snapshots/round3/FINAL-THIRD-ROUND-ENGINEERING-REPORT.md",
+      "bytes": 13026,
+      "sha256": "b6ac99b4a4dd53d0db895bfeb2560f3c37275d6575ccd89c3ee0d5182d055b7a"
+    },
+    {
+      "path": "raw-snapshots/round3/GPT-READ-FIRST.txt",
+      "bytes": 2089,
+      "sha256": "228dd3c3303056549550fb66c18be2a893834e29a696bef9bd44f31a8a532e49"
+    },
+    {
+      "path": "raw-snapshots/round3/SHA256SUMS",
+      "bytes": 10164,
+      "sha256": "8495e26fc91fd556e79dfb4c1d20db3b59c13b8db2342eef79839ed68254e602"
+    },
+    {
+      "path": "raw-snapshots/round3/manifest.json",
+      "bytes": 10250,
+      "sha256": "729c2c2e26f0f09fbb7196fa8911bbb5268d99d9743f768f5aa6ff77d01eb554"
+    },
+    {
+      "path": "raw-snapshots/round3/unresolved-issues.md",
+      "bytes": 4813,
+      "sha256": "428654b07d09eb37dc0ca751bef119d17c27072b1403b4d4bd4d02e9b5b38048"
+    }
+  ],
+  "self_note": "manifest.json 与 SHA256SUMS.txt 自身不含于文件清单（避免自引用）。SHA256SUMS.txt 每行 = sha256 + 两空格 + 相对路径。快照截断件已在 evidence-index.json 标注。"
+}

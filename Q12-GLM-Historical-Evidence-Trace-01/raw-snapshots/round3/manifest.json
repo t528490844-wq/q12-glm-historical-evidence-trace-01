@@ -1,0 +1,280 @@
+{
+ "schema": "q12-t3-delivery-manifest/v1",
+ "task": "Q12-P2.1-THIRD-ROUND-PROOF-DEFECT-ELIMINATION-AND-G2-READINESS-04",
+ "gate_id": "G-P2F-PROOF",
+ "gate_status": "NOT PASS",
+ "recommend_pass": false,
+ "preparation_only_g2": true,
+ "g2_implementation_authorization": false,
+ "no_unauthorized_production_changes": true,
+ "frozen_baseline_zip_sha256": "4f06165a4b8e01afc0288687c3a0cfc756671b465f7e5d2858dae1b2bd5f4a67",
+ "frozen_vectors_sha256": "b796fa53e57dd581daee5e3d5b0e94f6e7c287d008497459645e5ba7afb79dbf",
+ "git_head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+ "text_mirror_rule": "text-mirror/.txt 与源文件逐字节一致（不含 text-mirror 自身、manifest.json、SHA256SUMS）",
+ "manifest_coverage": "包内除 manifest.json 与 SHA256SUMS 自身外的全部文件",
+ "sha256sums_coverage": "包内除 SHA256SUMS 自身外的全部文件（含 manifest.json）",
+ "file_count": 1037,
+ "files": [
+ {
+ "path": "144-software-certificate-obligations/144-obligations-preparation.json",
+ "sha256": "432417fa862050633e47b354ab6f9313fd113d7c156eea68b237a898717138c7",
+ "bytes": 1044257
+ },
+ {
+ "path": "144-software-certificate-obligations/144-状态口径统一与字段词典.md",
+ "sha256": "80c24382b57f6cd0549b9f2e9a54bdc236bec8c6ed8d0b24da10ce8256666538",
+ "bytes": 8923
+ },
+ {
+ "path": "144-software-certificate-obligations/complex-6-extra-72-obligations.json",
+ "sha256": "be7c6361e038b9eb06db85b9e9695e5fc75047ffd25ef97e5e7bc53aea38940b",
+ "bytes": 301138
+ },
+ {
+ "path": "144-software-certificate-obligations/status-dictionary.json",
+ "sha256": "abacd747e8af15698c0ab540fb74ada5835dd937ac64c2162082907e5e30feaf",
+ "bytes": 12526
+ },
+ {
+ "path": "18-part-proof-reaudit/18-part-reaudit.json",
+ "sha256": "fdd97f6f5838980806f1ef1ff546f1cc86f21197053f7d6c9e3971856c394804",
+ "bytes": 233143
+ },
+ {
+ "path": "18-part-proof-reaudit/18部件全量证明重新审查报告.md",
+ "sha256": "e3bcf5534db03d7b94e787d85fadc67b614cf2f513b451491f401277abd1fce8",
+ "bytes": 176018
+ },
+ {
+ "path": "18-part-proof-reaudit/history_failed_runs/reaudit-dag-verification.run1_12of15.json",
+ "sha256": "ef889aa9ca2f28a19910320d03d5232311932530fcbe2fef88fb127d56cbb01e",
+ "bytes": 1848
+ },
+ {
+ "path": "18-part-proof-reaudit/reaudit-dag-verification.json",
+ "sha256": "0bc6cd6604ef2e97a4c93e669b28454d2816408479d1b040cff286fbeb9c9f6d",
+ "bytes": 1776
+ },
+ {
+ "path": "18-part-proof-reaudit/scripts/verify_reaudit_dag_and_matrix.py",
+ "sha256": "05bf508483192115203b206095dd09f00c59c4ae206f9e13a6e3564e31c2af84",
+ "bytes": 6785
+ },
+ {
+ "path": "CLAV-boundary-set-proof/CLAV-集合边界与几何闭环证明报告.md",
+ "sha256": "5b618313acf8cddba76d009ac1412bf1c18297bcce30f42011af50e1dcb08c1f",
+ "bytes": 22173
+ },
+ {
+ "path": "CLAV-boundary-set-proof/clav-closure-summary.json",
+ "sha256": "0a0324601a83fd34e1c94816b4a4306711af59c376c22635db37f9d9dbb670d0",
+ "bytes": 7207
+ },
+ {
+ "path": "CLAV-boundary-set-proof/clav-set-relation-diagram.svg",
+ "sha256": "4146e7b71f063e474fc9e87ef999c6394c6c6f60c97eb2e77800fe4ae321ece8",
+ "bytes": 2574
+ },
+ {
+ "path": "CLAV-boundary-set-proof/data/clav-set-verification.json",
+ "sha256": "96d1b49540585149aa092c224e55b1046c4e26cc67d16bbcb15f37ff9cfdd003",
+ "bytes": 4460
+ },
+ {
+ "path": "CLAV-boundary-set-proof/editorial-cleanup-log.json",
+ "sha256": "d8efba0fa4858b40107eeb27e7e46f26b22fd6bbbf2d08ac258ce7de0ecd6038",
+ "bytes": 831
+ },
+ {
+ "path": "CLAV-boundary-set-proof/history_superseded/CLAV-report-pre-editorial-cleanup.md",
+ "sha256": "68cc242072ced43d9b95204dbb94e4d3c35404aa06c54ffa334afe8ee64b1c54",
+ "bytes": 25669
+ },
+ {
+ "path": "CLAV-boundary-set-proof/history_superseded/clav-closure-summary-pre-editorial-cleanup.json",
+ "sha256": "f1f9cbe9e32198ed2d52f0a62a51f16c59c31021a6d83ba360046953b5e39d09",
+ "bytes": 7393
+ },
+ {
+ "path": "CLAV-boundary-set-proof/scripts/clav_geometry_probe.py",
+ "sha256": "d15e936bab306bc48de41aee3527240c22aa59ac66c307b40b6fc35c23050b49",
+ "bytes": 5162
+ },
+ {
+ "path": "CLAV-boundary-set-proof/scripts/clav_set_verification.py",
+ "sha256": "ca4884291fb83df4b3f48cf4cdaf3b0800049ba739ab5e2710f3475c5e30258f",
+ "bytes": 15405
+ },
+ {
+ "path": "FILE-INDEX.json",
+ "sha256": "3a757e24e31a88a881bf9c8f4536e9e60cded55f236e85f6dc75651067130c6a",
+ "bytes": 102592
+ },
+ {
+ "path": "FILE-INDEX.md",
+ "sha256": "1b119675071f7973eef56c6d4d32c80e527be20ed27f9283b68ce7a1dd4a9955",
+ "bytes": 99261
+ },
+ {
+ "path": "FINAL-THIRD-ROUND-ENGINEERING-REPORT.md",
+ "sha256": "11dc45c96303fca2df31eb503246825dee09faf5264a56be197ac7b78da5829e",
+ "bytes": 13117
+ },
+ {
+ "path": "G-P2F-PROOF-final-audit/G-P2F-PROOF-14项门禁最终审查报告.md",
+ "sha256": "696728049268760d49ffd377081bb1408fea47c83254803440834ee6212cde34",
+ "bytes": 23224
+ },
+ {
+ "path": "G-P2F-PROOF-final-audit/G-P2F-PROOF-final-audit.json",
+ "sha256": "c8f35445bb128594457faab37b71d1d14da6238d0f7c2cfa1935f5288de56999",
+ "bytes": 32231
+ },
+ {
+ "path": "G-P2F-PROOF-final-audit/gate-and-g2-verification.json",
+ "sha256": "df1c3689a37bda63ffac6d1fba9b2beccf4461d92ffc707b9a4d12ba2149314b",
+ "bytes": 1376
+ },
+ {
+ "path": "G-P2F-PROOF-final-audit/scripts/build_gate_audit.py",
+ "sha256": "fa906f513157c3edd2862c757199a3960ad3d8fd9ab6d2c5690a4a30e48040bc",
+ "bytes": 25566
+ },
+ {
+ "path": "G-P2F-PROOF-final-audit/scripts/verify_gate_and_g2.py",
+ "sha256": "4782822963948487f23847ad80457ad760df35a9cd900211234be788f06f2a92",
+ "bytes": 4294
+ },
+ {
+ "path": "G2-readiness-final-package/G2-readiness-package.json",
+ "sha256": "61ee2a5a9f929ad3dab61455b5915d822bb4e5ac905e785e0c21a2743e8a8e25",
+ "bytes": 6731
+ },
+ {
+ "path": "G2-readiness-final-package/G2准入准备包与阻断说明.md",
+ "sha256": "f2a6cf290d87309a626f81b276a4b3ae9b551d3d1800b7146e98f434a4fbb2b5",
+ "bytes": 4496
+ },
+ {
+ "path": "G2-readiness-final-package/scripts/build_g2_and_root_docs.py",
+ "sha256": "a915c6dab0848f261097d7c3c67bef43cc64e2ae659a69945d8927591d2870f3",
+ "bytes": 28312
+ },
+ {
+ "path": "GPT-READ-FIRST.txt",
+ "sha256": "228dd3c3303056549550fb66c18be2a893834e29a696bef9bd44f31a8a532e49",
+ "bytes": 2089
+ },
+ {
+ "path": "HAND-proof-closure/HAND-8项专项审查与证明闭环状态报告.md",
+ "sha256": "df5252737929bdbe06e17f669ffc9841f63629d95fa923c1b65c35dc46f076b7",
+ "bytes": 23121
+ },
+ {
+ "path": "HAND-proof-closure/hand-closure-summary.json",
+ "sha256": "bf35f1552f57aa0d147b6b2815dbd93af33b5c44f0fe7fa0d2dc3af32d33fd19",
+ "bytes": 6775
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/HEAD-36次结式与全边界闭环证明报告.md",
+ "sha256": "a2a43c3322aa495b601c5bc92da4ccc1310c3ba4141b1b39b47c9625b179bc54",
+ "bytes": 29885
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-candidate-crosscheck.json",
+ "sha256": "bec6da8fea953b0c97ae85be094351d5b4f79493b5ebb66a2bed9113c5089b40",
+ "bytes": 836
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-chartB-degree-bounds.json",
+ "sha256": "8f3ba782bc0eecbbe106facea9068b87dd69e92c4ff4bc97c9acd5e4ace52652",
+ "bytes": 297
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-closure-summary.json",
+ "sha256": "4a0d3a0fdc1e0110752aa95270acfede63dca7e581c5a221e05c780267362b17",
+ "bytes": 12297
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-degree-bounds-summary.json",
+ "sha256": "a05ccc6771e9b39a17077a73ca827a90bd26838f180561b71626ea6cf6a73816",
+ "bytes": 913
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-domain-interior-real-roots.json",
+ "sha256": "6f8f6a9b094b1973eeb866094a45f0deaab25c9e6c9b93d3c5251266e69056aa",
+ "bytes": 914
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-formal-sylvester-verification.json",
+ "sha256": "3f0b5fadc038b3b7930a3673136f5f588ae5e26b19706b3e4b6496e327e438a6",
+ "bytes": 1508
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-full-boundary-exact-verification.json",
+ "sha256": "3d55d07b751b72430e9ba21af24d0aaa4e6c256c1d495ddc48afd8a157efd9a0",
+ "bytes": 10380
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-global-min-crosscheck.json",
+ "sha256": "6ad47e28e1e8c88efff492ee46afd6ba3d06217c489463393f6c346a5950d237",
+ "bytes": 760
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-lagrange36-corrected-verification.json",
+ "sha256": "52fe703ee36d3c81293b71a1127ba6e36d6bb4380ce828f38f8c4615ba870faf",
+ "bytes": 15250
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-lagrange36-erratum.json",
+ "sha256": "539e1e0182a50f3029ace256c2b7dac8ac502635cb55a7b2d52f8dc48bd4151a",
+ "bytes": 3807
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-modular-3prime-results.json",
+ "sha256": "7f3e6552744f5068a44a74e7d749181814d1be377b8e918f5bf2b1c5fe01c83b",
+ "bytes": 6730
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-symbolic-leading-coefficients.json",
+ "sha256": "d2757be23e7ab360b5948da3fef6d501dda817fa297856154023193dc8f8f8c6",
+ "bytes": 1187
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head-symmetry-axis-drift-verification.json",
+ "sha256": "4b643814da71b650388f913e242b7e3c4a4b85ae8551c91d2f2cc812670eb4b8",
+ "bytes": 7016
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head_R_piece_II_exact_summary.json",
+ "sha256": "2deebd9075c55761160e7246c122eb5e445f192795fb04b7ea8c16ab17a6c640",
+ "bytes": 7672
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/head_R_piece_I_exact_summary.json",
+ "sha256": "e6eea7a9c486ffd3c25aa0affb3f60c63167596e698840f20d162251bb04d2db",
+ "bytes": 53306
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/history_pre_jawfix/INVALID_PRE_JAWFIX_head-candidate-crosscheck.json",
+ "sha256": "e28123a88b933da6825c876a507839f70600ff018a536854b0110948209d4f38",
+ "bytes": 834
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/history_pre_jawfix/INVALID_PRE_JAWFIX_head-chartB-degree-bounds.json",
+ "sha256": "8f3ba782bc0eecbbe106facea9068b87dd69e92c4ff4bc97c9acd5e4ace52652",
+ "bytes": 297
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/history_pre_jawfix/INVALID_PRE_JAWFIX_head-domain-interior-real-roots.json",
+ "sha256": "3e39a240e02808b2c282f4777acc4a36e5c22cfdeae0a59b6cbc66a11fa3e66b",
+ "bytes": 914
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/history_pre_jawfix/INVALID_PRE_JAWFIX_head-global-min-crosscheck.json",
+ "sha256": "00aff2b03f4d96a503741d4bf2419701e4fa781aadaf1de45535cc51b418b7e6",
+ "bytes": 758
+ },
+ {
+ "path": "HEAD-resultant-degree-proof/history_pre_jawfix/INVALID_PRE_JAWFIX_head-symbolic-leading-coefficients.json",
+ "sha256": "765e72a510ee47d904b732a4df64348664ebc5928e0739ab81f8c6c0059ab2f4",

@@ -1,0 +1,122 @@
+{
+  "purpose": "Q12-GLM-HISTORICAL-EVIDENCE-TRACE-AND-PROOF-CONSISTENCY-01 证据索引：两轮公开快照原件",
+  "snapshot_fetched": "2026-12-25（UTC），经 web_fetch 逐文件抓取；web_fetch 存在约 10KB 截断限制，截断项已标注",
+  "sources": {
+    "round2": "https://t528490844-wq.github.io/q12-p2.1-second-round/Q12-P2.1-Second-Round-Full-Proof-Attack/",
+    "round3": "https://t528490844-wq.github.io/q12-p2.1-third-round/Q12-P2.1-Third-Round-Proof-Defect-Elimination/"
+  },
+  "files": [
+    {
+      "key": "round2/GPT-READ-FIRST.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-second-round/Q12-P2.1-Second-Round-Full-Proof-Attack/GPT-READ-FIRST.txt",
+      "bytes": 2119,
+      "sha256": "fa9ffafe5027ad62f8e8c2fc4fef3fa6f15c2c9797774c80d3b085fce35c490b",
+      "truncated": false,
+      "note": "",
+      "local_original_comparison": "BYTE-EQUAL"
+    },
+    {
+      "key": "round2/RESUME-STATE.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-second-round/Q12-P2.1-Second-Round-Full-Proof-Attack/RESUME-STATE.md",
+      "bytes": 14035,
+      "sha256": "012bb2caf9d64cb5badf33ea2446eee3ec99590bd97937a23781a7a525598073",
+      "truncated": false,
+      "note": "",
+      "local_original_comparison": "NOT-CONFIRMED (snap 14035B vs local-original 14536B; first divergence at byte 1053; not a truncation pattern; cause not ascertainable from designated sources)"
+    },
+    {
+      "key": "round2/FINAL-ENGINEERING-REPORT.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-second-round/Q12-P2.1-Second-Round-Full-Proof-Attack/FINAL-ENGINEERING-REPORT.md",
+      "bytes": 5918,
+      "sha256": "f72e26033950ee10bdccd470903fb352051697452d6c4d3e64ed07fc1b36c232",
+      "truncated": false,
+      "note": "",
+      "local_original_comparison": "BYTE-EQUAL"
+    },
+    {
+      "key": "round2/G-P2F-PROOF-GATE-AUDIT.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-second-round/Q12-P2.1-Second-Round-Full-Proof-Attack/G-P2F-PROOF-GATE-AUDIT.md",
+      "bytes": 2183,
+      "sha256": "18c117720ce06a25d48a809e2aea9634f2ed993aea1a968092c69e53f2d67d7f",
+      "truncated": false,
+      "note": "",
+      "local_original_comparison": "BYTE-EQUAL"
+    },
+    {
+      "key": "round2/失败与反例矩阵-v2.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-second-round/Q12-P2.1-Second-Round-Full-Proof-Attack/%E5%A4%B1%E8%B4%A5%E4%B8%8E%E5%8F%8D%E4%BE%8B%E7%9F%A9%E9%98%B5-v2.md",
+      "bytes": 6582,
+      "sha256": "fd7f4590d64b3853740d88d93f8aee9fdf73b00cf5218251e2cb1d0973346353",
+      "truncated": false,
+      "note": "",
+      "local_original_comparison": "BYTE-EQUAL"
+    },
+    {
+      "key": "round2/未解决问题总表-v2.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-second-round/Q12-P2.1-Second-Round-Full-Proof-Attack/%E6%9C%AA%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98%E6%80%BB%E8%A1%A8-v2.md",
+      "bytes": 3978,
+      "sha256": "67b9cdeecc5630a7542d00ce6017c15c20b9b40062a928c0e7d3f7e63e87e3f9",
+      "truncated": false,
+      "note": "",
+      "local_original_comparison": "BYTE-EQUAL"
+    },
+    {
+      "key": "round2/GPT-REPORT-ALL.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-second-round/Q12-P2.1-Second-Round-Full-Proof-Attack/GPT-REPORT-ALL.md",
+      "bytes": 15782,
+      "sha256": "35025f9a359c20e86cfb4d35cb7e29ca0b996196aa45f58642c65fa964f7fedc",
+      "truncated": true,
+      "note": "",
+      "local_original_comparison": "NOT-CONFIRMED (snap 15782B vs local-original 66329B; truncated snapshot and differs from byte 0; unusable as byte-equality proof)"
+    },
+    {
+      "key": "round3/GPT-READ-FIRST.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-third-round/Q12-P2.1-Third-Round-Proof-Defect-Elimination/GPT-READ-FIRST.txt",
+      "bytes": 2089,
+      "sha256": "228dd3c3303056549550fb66c18be2a893834e29a696bef9bd44f31a8a532e49",
+      "truncated": false,
+      "note": "",
+      "local_original_comparison": "NO-LOCAL-ORIGINAL (third-round deliverable directory not authorized for reading; public snapshot only)"
+    },
+    {
+      "key": "round3/FINAL-THIRD-ROUND-ENGINEERING-REPORT.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-third-round/Q12-P2.1-Third-Round-Proof-Defect-Elimination/FINAL-THIRD-ROUND-ENGINEERING-REPORT.md",
+      "bytes": 13026,
+      "sha256": "b6ac99b4a4dd53d0db895bfeb2560f3c37275d6575ccd89c3ee0d5182d055b7a",
+      "truncated": false,
+      "note": "",
+      "local_original_comparison": "NO-LOCAL-ORIGINAL (third-round deliverable directory not authorized for reading; public snapshot only)"
+    },
+    {
+      "key": "round3/unresolved-issues.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-third-round/Q12-P2.1-Third-Round-Proof-Defect-Elimination/unresolved-issues.md",
+      "bytes": 4813,
+      "sha256": "428654b07d09eb37dc0ca751bef119d17c27072b1403b4d4bd4d02e9b5b38048",
+      "truncated": false,
+      "note": "",
+      "local_original_comparison": "NO-LOCAL-ORIGINAL (third-round deliverable directory not authorized for reading; public snapshot only)"
+    },
+    {
+      "key": "round3/manifest.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-third-round/Q12-P2.1-Third-Round-Proof-Defect-Elimination/manifest.json",
+      "bytes": 10250,
+      "sha256": "729c2c2e26f0f09fbb7196fa8911bbb5268d99d9743f768f5aa6ff77d01eb554",
+      "truncated": true,
+      "note": "",
+      "local_original_comparison": "NO-LOCAL-ORIGINAL (third-round deliverable directory not authorized for reading; public snapshot only)"
+    },
+    {
+      "key": "round3/SHA256SUMS",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-third-round/Q12-P2.1-Third-Round-Proof-Defect-Elimination/SHA256SUMS",
+      "bytes": 10164,
+      "sha256": "8495e26fc91fd556e79dfb4c1d20db3b59c13b8db2342eef79839ed68254e602",
+      "truncated": true,
+      "note": "",
+      "local_original_comparison": "NO-LOCAL-ORIGINAL (third-round deliverable directory not authorized for reading; public snapshot only)"
+    }
+  ],
+  "note_truncated": "truncated=true 的文件为抓取截断件，仅代表可获取前缀；完整文件未取得（任务限定只读公开快照）。其内容分析在交付中以未截断原文与已确证事实为准。",
+  "sha_note": "sha256 由设备端对本目录 raw-snapshots 实际落盘字节计算回填，非来源声明值；来源 SHA（如站点标注值）未随快照提供的字段一律不填。",
+  "sha_backfilled_at": "2026-12-26",
+  "local_comparison_note": "local_original_comparison 由设备端实测（2026-12-26）：本地基准目录为 Owner 授权的 s151/Q12-P2.1-Second-Round-Full-Proof-Attack（第一手交付原件）。BYTE-EQUAL = 快照字节与本地原件完全一致；NOT-CONFIRMED = 未获等同，引用该件时以公开快照文本名义单独成立。"
+}
